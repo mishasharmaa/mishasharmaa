@@ -2,7 +2,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/misha-sharma1/)
 
-I'm a 4th-Year Computer Science student with a high passion for Data Science, Web development, and Data Analysis!
+Recent Computer Science graduate with a high passion for Data Science, Web development, and Data Analysis! Currently pursuing a Master's in Software Engineering. 
 
 # About Me
 
